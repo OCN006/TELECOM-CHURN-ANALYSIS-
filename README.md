@@ -8,7 +8,7 @@ The project helps identify why customers leave, which customer segments are at h
 ## 🚀 Live Demo
 
 Add your deployed link here:
-`https://your-app-name.streamlit.app`
+https://tlcomchurnanalysis.streamlit.app/
 
 ---
 
